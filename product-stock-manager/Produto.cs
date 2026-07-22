@@ -1,0 +1,32 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Sistema_de_Estoque_de_Produtos
+{
+    internal class Produto
+    {
+        private string codigo;
+        private string descricao;
+        private string fornecedor;
+        private float preco;
+        private int quantidade;
+
+        public Produto(string codigo, string descricao, string fornecedor, float preco, int quantidade)
+        {
+            Codigo = codigo;
+            Descricao = descricao;
+            Fornecedor = fornecedor;
+            Preco = preco;
+            Quantidade = quantidade;
+        }
+
+        public string Codigo { get => codigo; set => codigo = value; }
+        public string Descricao { get => descricao; set => descricao = value; }
+        public string Fornecedor { get => fornecedor; set => fornecedor = value; }
+        public float Preco { get => preco; set => preco = value; }
+        public int Quantidade { get => quantidade; set => quantidade = value; }
+    }
+}
